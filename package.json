@@ -35,7 +35,7 @@
 		"typescript": ">=7 <8",
 		"vite": ">=8.2 <9"
 	},
-	"description": "Push-to-talk voice dictation for Windows, macOS and Linux.",
+	"description": "Speech-to-text (STT) app for Windows, macOS and Linux. Hold a key, speak, and the text is pasted where you type.",
 	"license": "GPL-3.0-only",
 	"homepage": "https://github.com/svbast/lethimvoice",
 	"repository": {

@@ -1,7 +1,8 @@
 # LetHim Voice
 
-Push-to-talk dictation for Windows, macOS and Linux. Hold a key, speak, let go: the
-text appears where your cursor is, cleaned up and ready to send.
+Speech-to-text (STT) app for Windows, macOS and Linux. Hold a key, speak, let go
+(push-to-talk): your speech becomes text where your cursor is, cleaned up and ready
+to send.
 
 ![The LetHim Voice settings window](.github/screenshots/home.png)
 
