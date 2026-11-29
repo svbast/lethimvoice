@@ -1,6 +1,6 @@
 # LetHim Voice
 
-Speech-to-text (STT) for Windows, macOS and Linux. Hold a key, speak, let go
+Speech-to-text (STT) app for Windows, macOS and Linux. Hold a key, speak, let go
 (push-to-talk): your speech becomes text where your cursor is, cleaned up and ready
 to send.
 
